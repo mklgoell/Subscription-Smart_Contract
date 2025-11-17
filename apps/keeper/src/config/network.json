@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "create2": {
+    "saltHex": "0x696d6574612d6175746f706179-0001" 
+  },
+  "environments": {
+    "mainnet": {
+      "chains": {
+        "bsc": {
+          "chainId": 56,
+          "name": "BNB Smart Chain",
+          "rpcUrls": ["https://bsc-dataseed.binance.org"],
+          "explorer": "https://bscscan.com",
+          "subscriptions": {
+            "address": "<FILL_AFTER_DEPLOY>"
+          },
+          "tokens": {
+            "USDC": { "address": "<USDC_MAINNET_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_MAINNET_ADDR>", "decimals": 18 },
+            "WNative": { "symbol": "WBNB", "address": "0xBB4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c", "decimals": 18 }
+          },
+          "routers": {
+            "pancakeV3": { "address": "<PANCAKE_V3_ROUTER_ADDR>" }
+          },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_FEED_USDC_USD>",
+              "USDTUSD": "<CL_FEED_USDT_USD>",
+              "WBNBUSD": "<CL_FEED_WBNB_USD>"
+            }
+          }
+        },
+        "polygon": {
+          "chainId": 137,
+          "name": "Polygon PoS",
+          "rpcUrls": ["https://polygon-rpc.com"],
+          "explorer": "https://polygonscan.com",
+          "subscriptions": {
+            "address": "<FILL_AFTER_DEPLOY>"
+          },
+          "tokens": {
+            "USDC": { "address": "<USDC_MAINNET_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_MAINNET_ADDR>", "decimals": 6 },
+            "WNative": { "symbol": "WMATIC", "address": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270", "decimals": 18 }
+          },
+          "routers": {
+            "quickswapV3": { "address": "<QUICKSWAP_V3_ROUTER_ADDR>" },
+            "uniswapV3": { "address": "<UNISWAP_V3_ROUTER_ADDR>" }
+          },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_FEED_USDC_USD>",
+              "USDTUSD": "<CL_FEED_USDT_USD>",
+              "WMATICUSD": "<CL_FEED_WMATIC_USD>"
+            }
+          }
+        },
+        "arbitrum": {
+          "chainId": 42161,
+          "name": "Arbitrum One",
+          "rpcUrls": ["https://arb1.arbitrum.io/rpc"],
+          "explorer": "https://arbiscan.io",
+          "subscriptions": { "address": "<FILL_AFTER_DEPLOY>" },
+          "tokens": {
+            "USDC": { "address": "<USDC_MAINNET_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_MAINNET_ADDR>", "decimals": 6 },
+            "WNative": { "symbol": "WETH", "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1", "decimals": 18 }
+          },
+          "routers": { "uniswapV3": { "address": "<UNISWAP_V3_ROUTER_ADDR>" } },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_FEED_USDC_USD>",
+              "USDTUSD": "<CL_FEED_USDT_USD>",
+              "WETHUSD": "<CL_FEED_WETH_USD>"
+            }
+          }
+        }
+      }
+    },
+
+    "testnet": {
+      "chains": {
+        "bsc": {
+          "chainId": 97,
+          "name": "BSC Testnet",
+          "rpcUrls": ["https://data-seed-prebsc-1-s1.binance.org:8545"],
+          "explorer": "https://testnet.bscscan.com",
+          "subscriptions": {
+            "address": "<FILL_AFTER_DEPLOY>"
+          },
+          "tokens": {
+            "USDC": { "address": "<USDC_TEST_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_TEST_ADDR>", "decimals": 18 },
+            "WNative": { "symbol": "WBNB", "address": "0xae13d989dac2f0debff460ac112a837c89baa7cd", "decimals": 18 }
+          },
+          "routers": { "pancakeV3": { "address": "<PANCAKE_V3_TEST_ROUTER_ADDR>" } },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_TEST_FEED_USDC_USD>",
+              "USDTUSD": "<CL_TEST_FEED_USDT_USD>",
+              "WBNBUSD": "<CL_TEST_FEED_WBNB_USD>"
+            }
+          }
+        },
+        "polygon": {
+          "chainId": 80001,
+          "name": "Polygon Mumbai",
+          "rpcUrls": ["https://rpc-mumbai.maticvigil.com/"],
+          "explorer": "https://mumbai.polygonscan.com",
+          "subscriptions": { "address": "<FILL_AFTER_DEPLOY>" },
+          "tokens": {
+            "USDC": { "address": "<USDC_TEST_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_TEST_ADDR>", "decimals": 6 },
+            "WNative": { "symbol": "WMATIC", "address": "0x9c3c9283d3e44854697cd22d3faa240cfb032889", "decimals": 18 }
+          },
+          "routers": {
+            "quickswapV3": { "address": "<QUICKSWAP_V3_TEST_ROUTER_ADDR>" },
+            "uniswapV3": { "address": "<UNISWAP_V3_TEST_ROUTER_ADDR>" }
+          },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_TEST_FEED_USDC_USD>",
+              "USDTUSD": "<CL_TEST_FEED_USDT_USD>",
+              "WMATICUSD": "<CL_TEST_FEED_WMATIC_USD>"
+            }
+          }
+        },
+        "arbitrum": {
+          "chainId": 421613,
+          "name": "Arbitrum Goerli",
+          "rpcUrls": ["https://goerli-rollup.arbitrum.io/rpc"],
+          "explorer": "https://goerli.arbiscan.io",
+          "subscriptions": { "address": "<FILL_AFTER_DEPLOY>" },
+          "tokens": {
+            "USDC": { "address": "<USDC_TEST_ADDR>", "decimals": 6 },
+            "USDT": { "address": "<USDT_TEST_ADDR>", "decimals": 6 },
+            "WNative": { "symbol": "WETH", "address": "0xB4fbF271143F4FBf7B91A5ded31805e42b2208d6", "decimals": 18 }
+          },
+          "routers": { "uniswapV3": { "address": "<UNISWAP_V3_TEST_ROUTER_ADDR>" } },
+          "oracles": {
+            "chainlink": {
+              "USDCUSD": "<CL_TEST_FEED_USDC_USD>",
+              "USDTUSD": "<CL_TEST_FEED_USDT_USD>",
+              "WETHUSD": "<CL_TEST_FEED_WETH_USD>"
+            }
+          }
+        }
+      }
+    },
+
+    "devnet": {
+      "chains": {
+        "solana": {
+          "cluster": "devnet",
+          "rpcUrls": ["https://api.devnet.solana.com"],
+          "explorer": "https://explorer.solana.com/?cluster=devnet",
+          "programs": { "subscriptions": "<FILL_IF_USED>" },
+          "mints": {
+            "USDC": { "mint": "<USDC_DEVNET_MINT>", "decimals": 6 },
+            "USDT": { "mint": "<USDT_DEVNET_MINT>", "decimals": 6 }
+          }
+        },
+        "sui": {
+          "network": "devnet",
+          "rpcUrls": ["https://fullnode.devnet.sui.io:443"],
+          "explorer": "https://suiexplorer.com/?network=devnet",
+          "packages": { "subscriptions": "<FILL_IF_USED>" },
+          "coins": {
+            "USDC": { "type": "<USDC_COIN_TYPE>", "decimals": 6 }
+          }
+        },
+        "aptos": {
+          "network": "devnet",
+          "rpcUrls": ["https://fullnode.devnet.aptoslabs.com/v1"],
+          "explorer": "https://explorer.aptoslabs.com/?network=devnet",
+          "modules": { "subscriptions": "<FILL_IF_USED>" },
+          "coins": { "USDC": { "type": "<USDC_COIN_TYPE>", "decimals": 6 } }
+        }
+      }
+    }
+  }
+}

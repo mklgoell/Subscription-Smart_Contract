@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply text-gray-900; }
+.bg-hero {
+  background-image: radial-gradient(1000px 600px at 0% 0%, rgba(59,130,246,0.15), transparent),
+                    radial-gradient(800px 500px at 100% 0%, rgba(16,185,129,0.15), transparent),
+                    radial-gradient(1000px 600px at 50% 100%, rgba(147,51,234,0.12), transparent);
+  background-color: #0b1020;
+}
+.card { @apply bg-white/5 backdrop-blur rounded-xl shadow border border-white/10 text-white; }
+.btn { @apply px-4 py-2 rounded font-medium transition; }
+.btn-primary { @apply bg-blue-600 hover:bg-blue-700 text-white; }
+.btn-ghost { @apply border border-white/30 text-white hover:bg-white/10; }
